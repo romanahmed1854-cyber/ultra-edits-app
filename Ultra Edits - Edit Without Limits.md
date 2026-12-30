@@ -1,4 +1,4 @@
-**▶**Ultra Edits
+**▶** Ultra Edits
 
 ↩
 
@@ -20,7 +20,7 @@ Edit Without Limits - Orange + Black Premium
 
 ### Templates
 
-CinematicVHSNeonVintage
+Cinematic VHS Neon Vintage
 
 ### AI Tools
 
@@ -33,11 +33,11 @@ Auto Subtitle - Background Remover - Reel Maker - Thumbnail
 
 PiP
 
-🔊🔇⛶⛶✂️
+🔊 🔇 ⛶ ⛶ ✂️
 
 ### Timeline
 
-0s5s10s15s20s25s30s
+0s 5s 10s 15s 20s 25s 30s
 
 **V1**
 
